@@ -17,5 +17,6 @@ htmlcov/
 .vscode/
 .DS_Store
 
-# Generated article corpus
+# Generated article corpus and job logs
 /articles/
+/logs/
