@@ -1,0 +1,18 @@
+# Environment variables
+.env
+.env.*
+!.env.sample
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+.DS_Store
