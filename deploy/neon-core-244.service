@@ -1,0 +1,12 @@
+[Unit]
+Description=OptiBot daily scrape and upload
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/optibot.env
+ExecStart=/opt/neon-core-244/deploy/run_daily.sh
+StandardOutput=journal
+StandardError=journal
+TimeoutStartSec=1800
