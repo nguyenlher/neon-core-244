@@ -16,3 +16,6 @@ htmlcov/
 .idea/
 .vscode/
 .DS_Store
+
+# Generated article corpus
+/articles/
